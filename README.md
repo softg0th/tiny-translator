@@ -13,4 +13,8 @@ Dependensies in the requirements.txt could be incomplete (cuz I built this crap 
 3. comic-speech-bubble-detector;
 4. manga-ocr-base.
 
+You also could need:
+1. A local LLM (mistral nemo via text generation webui API in my case);
+2. A comic sans (or another) font.
+
 It would be an honor for me if such a tool were used to translate hentai!
